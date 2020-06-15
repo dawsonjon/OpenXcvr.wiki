@@ -8,11 +8,13 @@ The PCB design is currently in development.
 ![radio_3d_front](images/radio_3d_back.png)
 ![radio_3d_front](images/tx_3d_front.png)
 
-The schematics can be found here:
+The schematics can be found [here](https://github.com/dawsonjon/OpenXcvr/blob/master/pcb/openxcvr/tx_pcb_pdfs/TX_BOARD.pdf) and [here](https://github.com/dawsonjon/OpenXcvr/blob/master/pcb/openxcvr/radio_pdfs/RADIO.pdf)
 
 The gerber files can be found here:
+TBD
 
-A provisional BOM is here:
+A provisional BOM is [here](
+https://github.com/dawsonjon/OpenXcvr/blob/master/pcb/openxcvr/BOM.ods)
 
 
 
