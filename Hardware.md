@@ -37,7 +37,7 @@ The soft-rock uses an LT6231 op-amp, whereas the QRP-labs design uses an LM4562 
 
 ### I/Q ADC
 
-![Audio ADC](ADC.png)
+![Audio ADC](images/ADC.png)
 
 The MAX 10 device has an in-built 12-bit ADC, I did some experiments using the inbuilt ADC, but I didn't get very good results. I think that the 12-bit ADC just doesn't have sufficient dynamic range for this application. I considered using a programmable gain amplifier to drive the ADC but rejected this idea because it would be more expensive than using a dedicated audio ADC and would not have performed as well. A number of modules using a 24-bit stereo [PCM1802 ADC](http://www.ti.com/lit/ds/symlink/pcm1802.pdf) are available cheaply on eBay, one of these modules was selected for the prototype and it worked well. These ADCs are inexpensive and provide more than adequate dynamic range. They also allow a decent sample rate of 96kS/s providing more than enough bandwidth for the modes used on HF ham bands. 
 
@@ -53,15 +53,23 @@ The sigma-delta ADC provides enough dynamic range to allow a digital volume cont
 
 ### Microphone pre-amplifier
 
-The first prototype design used a max9814 based module with an electret condenser microphone. The max9814 gave enough gain to drive the 0-3v input of the FPGAs built-in ADC, and the inbuilt AGC also worked well. The AGC also has the effect of amplifying background noise, which isn't really desirable for a communications transmitter. For this reason, it was decided to use a simple operation amplifier with a fixed gain of up to 60dB. The FPGA has sufficient capacity to provide any additional gain control/compression that might be needed. The amplifier uses a very cheap MCP6002 dual op-amp. The other half of the amplifier is used to generate a 2.5v split supply rail to bias signals in the FST3253 bus switches.
+![Microphone pre-amplifier](images/microphone_preamp.png)
 
-### TX output
-
-The FPGA uses a single GPIO pin with oversampling and dithering to generate the transmit output RF. The output swing is about 2v peak to peak, and the IO pin is capable of sourcing or sinking 8 mA of current. Which works out at about 5mW (7dBm). The manufacturer doesn't really specify the output impedance. However, the IO pin is specified to maintain a high output of 2.4v from a 3.3v supply when sourcing 8mA, indicating a voltage drop of less than 0.9v. Based on this, the resistance of the output must be less than 112 ohms. When driving low, the output is specified to be less than 0.8v when sinking 8 mA, this makes the resistance less than 100 ohms. Based on this, I assume that the output impedance is somewhere in the region of 100 ohms.
+The first prototype design used a max9814 based module with an electret condenser microphone. The max9814 gave enough gain to drive the 0-3v input of the FPGAs built-in ADC, and the inbuilt AGC also worked well. The AGC also has the effect of amplifying background noise, which isn't really desirable for a communications transmitter. For this reason, it was decided to use a simple operation amplifier with a fixed gain of 60dB. The FPGA has sufficient capacity to provide any gain control/compression that might be needed. The amplifier uses a very cheap MCP6002 dual op-amp. The other half of the amplifier is used to generate a 2.5v split supply rail to bias signals in the FST3253 bus switches.
 
 ### RF PA
 
-To build a QRP transceiver with a similar spec to the existing products, an HF power amplifier with an output of about 10 watts seems appropriate. In keeping with the low-cost theme, an amplifier based on BS170 and/or IRF510 MOSFET transistors seems to be the way to go. The [linear amplifier](https://www.qrp-labs.com/linear.html) from QRP-kits seems to fit the bill. Rather than attempt to design an amplifier from scratch, I have opted to simply buy one of these kits.
+The RF power amplifier draws upon a number of CW transmitters that use the BS170 n-channel MOSFET in a switching configuration to achieve a very high efficiency. [These](https://www.qrpkits.com/mbdc.html) [designs](https://www.qrpkits.com/survivor.html) [by](https://www.qrpkits.com/tribander.html) [KD1JV](https://www.qrpkits.com/pfr3.html), the [norcal 2030](http://www.norcalqrp.org/nc2030.htm), this [design by kk9jef](https://kk9jef.wordpress.com/2016/05/27/an-si5351-driven-qrp-amplifier/) and the [QCX+](https://www.qrp-labs.com/qcxp.html) all use similar designs to give 5W(ish) with a 12v supply.
+
+Some background info on these types of design can be found in [these](http://www.norcalqrp.org/files/Class_E_Amplifiers.pdf) [articles](https://web.archive.org/web/20041119005230/http://www.aoc.nrao.edu/~pharden/hobby/_ClassDEF1.pdf) give some background on switched-mode RF amplifiers. The main drawback from this kind of amplifier is that the output is non-linear, in an ideal amplifier the transistors would always be fully-on or fully-off. This is fine for modes with a constant envelope such as CW or FM, but it won't work for AM or SSB.
+
+[These lecture notes](http://rfic.eecs.berkeley.edu/ee242/pdf/Module_6_2_PA_Classes.pdf) describe how the power supply can be varied to control the amplitude of the RF amplifier. [An innovative modification to the QCX](https://github.com/threeme3/QCX-SSB) puts this technique into practice. This type of amplifier turns out to be a very good fit for this project, and actually results in quite a few simplifications to the firmware and hardware. In this scheme the RF amplifier *is* the transmit mixer. 
+
+The baseband signal is present in the transmitter in a rectangular (I and Q) form. This can be converted into polar (phase and magnitude) form using the CORDIC algorithm. (This is a component that already exist in the receiver firmware). The phase amplitude is simply added to the accumulator in the NCO, modulating the phase of the local oscillator. The local oscillator becomes the RF signal that is amplified by the switching RF amplifier. The magnitude component controls the supply voltage to the RF amplifier. This is achieved using an audio amplifier. Since the RF Amplifier is so efficient, it would be a shame to waste power in the audio amplifier. An efficient amplifier capable of supplying more than 5W of audio power is required.
+
+The OpenXcvr uses a [class-D amplifier](https://en.wikipedia.org/wiki/Class-D_amplifier#:~:text=A%20class%2DD%20amplifier%20or,devices%20as%20in%20other%20amplifiers.). The PWM amplitude signal from the FPGA switches a single p-channel MOSFET. A Schottky diode allows current to flow through the output filter inductors while the FET is switched off. The circuit is actually identical to a [buck converter](https://en.wikipedia.org/wiki/Buck_converter), but it is more useful to think of the circuit as an amplifier because the voltage level is changing while the load remains constant. A 5 pole LC filter removes the amplifiers switching noise.
+
+
 
 ### Low Pass Filter
 
