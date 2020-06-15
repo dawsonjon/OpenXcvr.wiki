@@ -59,6 +59,10 @@ The first prototype design used a max9814 based module with an electret condense
 
 ### RF PA
 
+![RF Power Amplifier](images/RF_pa.png)
+
+The OpenXCVR is designed to have a low-cost yet efficient QRP-level power amplifier. A simple and efficient design reduces the cost, and allows for portable battery powered operation.
+
 The RF power amplifier draws upon a number of CW transmitters that use the BS170 n-channel MOSFET in a switching configuration to achieve a very high efficiency. [These](https://www.qrpkits.com/mbdc.html) [designs](https://www.qrpkits.com/survivor.html) [by](https://www.qrpkits.com/tribander.html) [KD1JV](https://www.qrpkits.com/pfr3.html), the [norcal 2030](http://www.norcalqrp.org/nc2030.htm), this [design by kk9jef](https://kk9jef.wordpress.com/2016/05/27/an-si5351-driven-qrp-amplifier/) and the [QCX+](https://www.qrp-labs.com/qcxp.html) all use similar designs to give 5W(ish) with a 12v supply.
 
 Some background info on these types of design can be found in [these](http://www.norcalqrp.org/files/Class_E_Amplifiers.pdf) [articles](https://web.archive.org/web/20041119005230/http://www.aoc.nrao.edu/~pharden/hobby/_ClassDEF1.pdf) give some background on switched-mode RF amplifiers. The main drawback from this kind of amplifier is that the output is non-linear, in an ideal amplifier the transistors would always be fully-on or fully-off. This is fine for modes with a constant envelope such as CW or FM, but it won't work for AM or SSB.
@@ -68,8 +72,6 @@ Some background info on these types of design can be found in [these](http://www
 The baseband signal is present in the transmitter in a rectangular (I and Q) form. This can be converted into polar (phase and magnitude) form using the CORDIC algorithm. (This is a component that already exist in the receiver firmware). The phase amplitude is simply added to the accumulator in the NCO, modulating the phase of the local oscillator. The local oscillator becomes the RF signal that is amplified by the switching RF amplifier. The magnitude component controls the supply voltage to the RF amplifier. This is achieved using an audio amplifier. Since the RF Amplifier is so efficient, it would be a shame to waste power in the audio amplifier. An efficient amplifier capable of supplying more than 5W of audio power is required.
 
 The OpenXcvr uses a [class-D amplifier](https://en.wikipedia.org/wiki/Class-D_amplifier#:~:text=A%20class%2DD%20amplifier%20or,devices%20as%20in%20other%20amplifiers.). The PWM amplitude signal from the FPGA switches a single p-channel MOSFET. A Schottky diode allows current to flow through the output filter inductors while the FET is switched off. The circuit is actually identical to a [buck converter](https://en.wikipedia.org/wiki/Buck_converter), but it is more useful to think of the circuit as an amplifier because the voltage level is changing while the load remains constant. A 5 pole LC filter removes the amplifiers switching noise.
-
-
 
 ### Low Pass Filter
 
