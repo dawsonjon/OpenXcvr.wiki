@@ -4,7 +4,7 @@
 
 ### Bandpass filters
 
-![Bandpass Filters](images/"Band Pass Filters.png")
+![Bandpass Filters](images/Band\ Pass\ Filters.png)
 
 The Quadrature Sampling Detector (QSD) mixer uses a square wave local oscillator and is therefore sensitive not only to the tuned frequency but also to odd harmonics, the strongest being the third harmonic (3x the tuned frequency). To prevent signals at the harmonic frequencies interfering with the signal of interest, a bandpass filter is placed in front of the receiver.
 
