@@ -57,6 +57,8 @@ The sigma-delta ADC provides enough dynamic range to allow a digital volume cont
 
 The first prototype design used a max9814 based module with an electret condenser microphone. The max9814 gave enough gain to drive the 0-3v input of the FPGAs built-in ADC, and the inbuilt AGC also worked well. The AGC also has the effect of amplifying background noise, which isn't really desirable for a communications transmitter. For this reason, it was decided to use a simple operation amplifier with a fixed gain of 60dB. The FPGA has sufficient capacity to provide any gain control/compression that might be needed. The amplifier uses a very cheap MCP6002 dual op-amp. The other half of the amplifier is used to generate a 2.5v split supply rail to bias signals in the FST3253 bus switches.
 
+## Transmitter
+
 ### RF PA
 
 ![RF Power Amplifier](images/RF_pa.png)
@@ -73,11 +75,19 @@ The baseband signal is present in the transmitter in a rectangular (I and Q) for
 
 The OpenXcvr uses a [class-D amplifier](https://en.wikipedia.org/wiki/Class-D_amplifier#:~:text=A%20class%2DD%20amplifier%20or,devices%20as%20in%20other%20amplifiers.). The PWM amplitude signal from the FPGA switches a single p-channel MOSFET. A Schottky diode allows current to flow through the output filter inductors while the FET is switched off. The circuit is actually identical to a [buck converter](https://en.wikipedia.org/wiki/Buck_converter), but it is more useful to think of the circuit as an amplifier because the voltage level is changing while the load remains constant. A 5 pole LC filter removes the amplifiers switching noise.
 
+The BS170 transistors forming the RF power amplifier are driven by 74AC series logic that has a 25mA drive strength. To allow maximum drive to each transistor, each transistor is driven by it's own gate. The fourth gate conveniently switches off the amplifier when in recieve. To help ensure that the transistors get switched completely on, a trimpot provides a variable "bias". Note that the transistors should be off when the drivers are inactive, so the bias voltage is adjusted just below the threshold voltage say 3v. The MOSFET gates can then swing from about around 3-8v. Many similar designs are class-E designs (or "resonate out" the drain-source capacitance) to achieve greater efficiency. This approach limits the bandwidth of the amplifier. Since I want to operate across a range of HF bands, I have decided not to adopt this approach. In practice, the source-drain capacitance of the BS170 is actually relatively low, so the power loss due to this specific capacitance is actually quite low compared to the other losses.
+
+![Output Power Plots](images/output_powers.png)
+
+The flexibility of the FPGA actually allows some other properties of the switching amplifier to be exploited. It is fairly easy to increase the duty cycle of the local oscillator, which in-turn increases the voltage swing of the RF output. Some experiments have shown that higher duty cycles increase the power output. These changes in duty cycle have a similar effect to increasing the turns ratio of an output transformer, giving an improved match between the amplifier and the load. Control of the duty cycle allows the firmware to have some control over the amplifiers output impedance, without any additional expense.
+
 ### Low Pass Filter
+
+![Low Pass Filters](images/low-pass.png)
 
 Due to the dithering employed, the TX output should be relatively free from harmonics. The power in the harmonics is effectively converted into wideband noise. Most of this noise lies outside the HF band and is filtered away. However, the Power Amplifier may add additional harmonics and good practice dictates that a low pass filter should be employed after the Power Amplifier to prevent unwanted spurious emissions.
 
-The low pass filter must handle 10 watts of RF power, so the inductors used in the low pass filter are hand-wound toroidal inductors. OpenXCVR uses a relay switched design similar in principle to [mcHF](http://www.m0nka.co.uk/) and [ubitx](https://ubitx.net/). This [article](https://www.qrp-labs.com/images/lpfkit/gqrplpf.pdf) provides the basic filter designs.
+The low pass filter must handle 5 (ish) watts of RF power, so the inductors used in the low pass filter are hand-wound toroidal inductors. OpenXCVR uses a relay switched design similar in principle to [mcHF](http://www.m0nka.co.uk/) and [ubitx](https://ubitx.net/). This [article](https://web.archive.org/web/20121023003631/http://www.gqrp.com/technical2.htm) provides the basic filter designs.
 
 AXICOM d2n relays have been selected because they have been used successfully in other HF applications for example in [ubitx](http://ubitx.net/spectral-purity/) and [easy tr switch](https://www.qrpkits.com/ezseries.html#eztrsw).
 
@@ -86,5 +96,7 @@ AXICOM d2n relays have been selected because they have been used successfully in
 The transmit-receive switch simply uses an AXICOM d2n relay to switch the antenna connector between the RF input to the receiver and the RF output from the Power amplifier. A BS170 MOSFET provides the active-low transmit enable signal used by the QRP-labs power amplifier to switch off the bias voltage when receiving.
 
 ### Power Meter and SWR meter
+
+![SWR Bridge](images/SWR_bridge.png)
 
 [This article](https://sites.google.com/view/kn9b/digital-swr-meter) describes the design of a QRP SWR meter using an Arduino and a Stockton Bridge. OpenXCVR uses the same basic design but uses spare FPGA analogue inputs to measure the forward and reverse power.
