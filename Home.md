@@ -10,7 +10,7 @@ There are many HF radio receivers based on a Quadrature Sampling Detector (QSD) 
 
 The [soft-rock](http://www.wb5rvz.org/) and [QRP-labs](https://www.qrp-labs.com/receiver.html) receivers require a PC with a sound card to demodulate the I and Q outputs. [mcHF](http://www.m0nka.co.uk/) and the [Elekraft kx-3](https://elecraft.com/products/kx3-all-mode-160-6-m-transceiver) receivers have built-in Audio ADC and CPU, to replace the PC providing a stand-alone radio.
 
-Projects such as [rpitx](https://github.com/F5OEO/rpitx) and [FPGA-TX](https://github.com/dawsonjon/FPGA-TX) also show that it is possible to build a flexible radio transmitter using a high-speed digital IO pin. I have experimented building receivers using similar techniques, and while I have been successful in receiving some signals using these techniques, I have not been able to achieve sufficient dynamic range to build a useful receiver.
+Projects such as [rpitx](https://github.com/F5OEO/rpitx) and [FPGA-TX](https://github.com/dawsonjon/FPGA-TX) also show that it is possible to build a flexible radio transmitter using a high-speed digital IO pin. I have experimented with building receivers using [similar techniques](https://github.com/dawsonjon/FPGA-radio), and while I have been successful in receiving some signals, I have not been able to achieve sufficient dynamic range to build a useful receiver.
 
 The MAX1000 is one of the cheapest FPGA development cards available, it has sufficient capacity to implement:
 - the DSP algorithms needed to demodulate I and Q outputs from a Tayloe mixer
