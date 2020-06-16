@@ -2,6 +2,8 @@
 
 ## FPGA
 
+![Max 1000](images/max1000.jpg)
+
 The heart of the radio is the [MAX1000 FPGA module](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/MAX1000-Intel-MAX10/). This contains a small, yet quite capable MAX10 FPGA made by intel (used to be Altera). To make the design simple, and as cheap as possible I have tried to put as many features as possible into the FPGA. 
 
 * The FPGA implements all the SDR functions, (de)modulation, filtering, AGC, audio processing. CW, SSB, AM, and FM modes are implemented.
