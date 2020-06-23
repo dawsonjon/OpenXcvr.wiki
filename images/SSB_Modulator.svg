@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.2" width="297mm" height="210mm" viewBox="0 0 29700 21000" preserveAspectRatio="xMidYMid" fill-rule="evenodd" stroke-width="28.222" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" xmlns:ooo="http://xml.openoffice.org/svg/export" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:presentation="http://sun.com/xmlns/staroffice/presentation" xmlns:smil="http://www.w3.org/2001/SMIL20/" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xml:space="preserve">
+ <defs class="ClipPathGroup">
+  <clipPath id="presentation_clip_path" clipPathUnits="userSpaceOnUse">
+   <rect x="0" y="0" width="29700" height="21000"/>
+  </clipPath>
+  <clipPath id="presentation_clip_path_shrink" clipPathUnits="userSpaceOnUse">
+   <rect x="29" y="21" width="29641" height="20958"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_1" horiz-adv-x="2048">
+   <font-face font-family="Liberation Sans embedded" units-per-em="2048" font-weight="normal" font-style="normal" ascent="1852" descent="423"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="t" horiz-adv-x="531" d="M 554,8 C 495,-8 434,-16 372,-16 228,-16 156,66 156,229 L 156,951 31,951 31,1082 163,1082 216,1324 336,1324 336,1082 536,1082 536,951 336,951 336,268 C 336,216 345,180 362,159 379,138 408,127 450,127 474,127 509,132 554,141 L 554,8 Z"/>
+   <glyph unicode="s" horiz-adv-x="901" d="M 950,299 C 950,197 912,118 835,63 758,8 650,-20 511,-20 376,-20 273,2 200,47 127,91 79,160 57,254 L 216,285 C 231,227 263,185 311,158 359,131 426,117 511,117 602,117 669,131 712,159 754,187 775,229 775,285 775,328 760,362 731,389 702,416 654,438 589,455 L 460,489 C 357,516 283,542 240,568 196,593 162,624 137,661 112,698 100,743 100,796 100,895 135,970 206,1022 276,1073 378,1099 513,1099 632,1099 727,1078 798,1036 868,994 912,927 931,834 L 769,814 C 759,862 732,899 689,925 645,950 586,963 513,963 432,963 372,951 333,926 294,901 275,864 275,814 275,783 283,758 299,738 315,718 339,701 370,687 401,673 467,654 568,629 663,605 732,583 774,563 816,542 849,520 874,495 898,470 917,442 930,410 943,377 950,340 950,299 Z"/>
+   <glyph unicode="r" horiz-adv-x="530" d="M 142,0 L 142,830 C 142,906 140,990 136,1082 L 306,1082 C 311,959 314,886 314,861 L 318,861 C 347,954 380,1017 417,1051 454,1085 507,1102 575,1102 599,1102 623,1099 648,1092 L 648,927 C 624,934 592,937 552,937 477,937 420,905 381,841 342,776 322,684 322,564 L 322,0 142,0 Z"/>
+   <glyph unicode="n" horiz-adv-x="874" d="M 825,0 L 825,686 C 825,757 818,813 804,852 790,891 768,920 737,937 706,954 661,963 602,963 515,963 447,933 397,874 347,815 322,732 322,627 L 322,0 142,0 142,851 C 142,977 140,1054 136,1082 L 306,1082 C 307,1079 307,1070 308,1055 309,1040 310,1024 311,1005 312,986 313,950 314,897 L 317,897 C 358,972 406,1025 461,1056 515,1087 582,1102 663,1102 782,1102 869,1073 924,1014 979,955 1006,857 1006,721 L 1006,0 825,0 Z"/>
+   <glyph unicode="l" horiz-adv-x="187" d="M 138,0 L 138,1484 318,1484 318,0 138,0 Z"/>
+   <glyph unicode="i" horiz-adv-x="187" d="M 137,1312 L 137,1484 317,1484 317,1312 137,1312 Z M 137,0 L 137,1082 317,1082 317,0 137,0 Z"/>
+   <glyph unicode="f" horiz-adv-x="557" d="M 361,951 L 361,0 181,0 181,951 29,951 29,1082 181,1082 181,1204 C 181,1303 203,1374 246,1417 289,1460 356,1482 445,1482 495,1482 537,1478 572,1470 L 572,1333 C 542,1338 515,1341 492,1341 446,1341 413,1329 392,1306 371,1283 361,1240 361,1179 L 361,1082 572,1082 572,951 361,951 Z"/>
+   <glyph unicode="e" horiz-adv-x="980" d="M 276,503 C 276,379 302,283 353,216 404,149 479,115 578,115 656,115 719,131 766,162 813,193 844,233 861,281 L 1019,236 C 954,65 807,-20 578,-20 418,-20 296,28 213,123 129,218 87,360 87,548 87,727 129,864 213,959 296,1054 416,1102 571,1102 889,1102 1048,910 1048,527 L 1048,503 276,503 Z M 862,641 C 852,755 823,838 775,891 727,943 658,969 568,969 481,969 412,940 361,882 310,823 282,743 278,641 L 862,641 Z"/>
+   <glyph unicode="d" horiz-adv-x="927" d="M 821,174 C 788,105 744,55 689,25 634,-5 565,-20 484,-20 347,-20 247,26 183,118 118,210 86,349 86,536 86,913 219,1102 484,1102 566,1102 634,1087 689,1057 744,1027 788,979 821,914 L 823,914 821,1035 821,1484 1001,1484 1001,223 C 1001,110 1003,36 1007,0 L 835,0 C 833,11 831,35 829,74 826,113 825,146 825,174 L 821,174 Z M 275,542 C 275,391 295,282 335,217 375,152 440,119 530,119 632,119 706,154 752,225 798,296 821,405 821,554 821,697 798,802 752,869 706,936 633,969 532,969 441,969 376,936 336,869 295,802 275,693 275,542 Z"/>
+   <glyph unicode="a" horiz-adv-x="1060" d="M 414,-20 C 305,-20 224,9 169,66 114,123 87,202 87,302 87,414 124,500 198,560 271,620 390,652 554,656 L 797,660 797,719 C 797,807 778,870 741,908 704,946 645,965 565,965 484,965 426,951 389,924 352,897 330,853 323,793 L 135,810 C 166,1005 310,1102 569,1102 705,1102 807,1071 876,1009 945,946 979,856 979,738 L 979,272 C 979,219 986,179 1000,152 1014,125 1041,111 1080,111 1097,111 1117,113 1139,118 L 1139,6 C 1094,-5 1047,-10 1000,-10 933,-10 885,8 855,43 824,78 807,132 803,207 L 797,207 C 751,124 698,66 637,32 576,-3 501,-20 414,-20 Z M 455,115 C 521,115 580,130 631,160 682,190 723,231 753,284 782,336 797,390 797,445 L 797,534 600,530 C 515,529 451,520 408,504 364,488 330,463 307,430 284,397 272,353 272,299 272,240 288,195 320,163 351,131 396,115 455,115 Z"/>
+   <glyph unicode="H" horiz-adv-x="1165" d="M 1121,0 L 1121,653 359,653 359,0 168,0 168,1409 359,1409 359,813 1121,813 1121,1409 1312,1409 1312,0 1121,0 Z"/>
+   <glyph unicode="F" horiz-adv-x="1006" d="M 359,1253 L 359,729 1145,729 1145,571 359,571 359,0 168,0 168,1409 1169,1409 1169,1253 359,1253 Z"/>
+   <glyph unicode="B" horiz-adv-x="1112" d="M 1258,397 C 1258,272 1212,174 1121,105 1030,35 903,0 740,0 L 168,0 168,1409 680,1409 C 1011,1409 1176,1295 1176,1067 1176,984 1153,914 1106,857 1059,800 993,762 908,743 1020,730 1106,692 1167,631 1228,569 1258,491 1258,397 Z M 984,1044 C 984,1120 958,1174 906,1207 854,1240 779,1256 680,1256 L 359,1256 359,810 680,810 C 782,810 858,829 909,868 959,906 984,965 984,1044 Z M 1065,412 C 1065,578 948,661 715,661 L 359,661 359,153 730,153 C 847,153 932,175 985,218 1038,261 1065,326 1065,412 Z"/>
+   <glyph unicode="4" horiz-adv-x="1060" d="M 881,319 L 881,0 711,0 711,319 47,319 47,459 692,1409 881,1409 881,461 1079,461 1079,319 881,319 Z M 711,1206 C 710,1202 700,1184 683,1153 666,1122 653,1100 644,1087 L 283,555 229,481 213,461 711,461 711,1206 Z"/>
+   <glyph unicode="/" horiz-adv-x="583" d="M 0,-20 L 411,1484 569,1484 162,-20 0,-20 Z"/>
+   <glyph unicode="-" horiz-adv-x="531" d="M 91,464 L 91,624 591,624 591,464 91,464 Z"/>
+   <glyph unicode=" " horiz-adv-x="556"/>
+  </font>
+ </defs>
+ <defs class="TextShapeIndex">
+  <g ooo:slide="id1" ooo:id-list="id3 id4 id5 id6 id7 id8 id9 id10 id11 id12 id13 id14 id15 id16 id17 id18 id19 id20 id21 id22 id23 id24 id25 id26 id27 id28 id29 id30 id31 id32 id33 id34 id35 id36 id37 id38 id39 id40 id41 id42 id43 id44 id45 id46 id47 id48"/>
+ </defs>
+ <defs class="EmbeddedBulletChars">
+  <g id="bullet-char-template-57356" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 580,1141 L 1163,571 580,0 -4,571 580,1141 Z"/>
+  </g>
+  <g id="bullet-char-template-57354" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 8,1128 L 1137,1128 1137,0 8,0 8,1128 Z"/>
+  </g>
+  <g id="bullet-char-template-10146" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 174,0 L 602,739 174,1481 1456,739 174,0 Z M 1358,739 L 309,1346 659,739 1358,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10132" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 2015,739 L 1276,0 717,0 1260,543 174,543 174,936 1260,936 717,1481 1274,1481 2015,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10007" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 0,-2 C -7,14 -16,27 -25,37 L 356,567 C 262,823 215,952 215,954 215,979 228,992 255,992 264,992 276,990 289,987 310,991 331,999 354,1012 L 381,999 492,748 772,1049 836,1024 860,1049 C 881,1039 901,1025 922,1006 886,937 835,863 770,784 769,783 710,716 594,584 L 774,223 C 774,196 753,168 711,139 L 727,119 C 717,90 699,76 672,76 641,76 570,178 457,381 L 164,-76 C 142,-110 111,-127 72,-127 30,-127 9,-110 8,-76 1,-67 -2,-52 -2,-32 -2,-23 -1,-13 0,-2 Z"/>
+  </g>
+  <g id="bullet-char-template-10004" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 285,-33 C 182,-33 111,30 74,156 52,228 41,333 41,471 41,549 55,616 82,672 116,743 169,778 240,778 293,778 328,747 346,684 L 369,508 C 377,444 397,411 428,410 L 1163,1116 C 1174,1127 1196,1133 1229,1133 1271,1133 1292,1118 1292,1087 L 1292,965 C 1292,929 1282,901 1262,881 L 442,47 C 390,-6 338,-33 285,-33 Z"/>
+  </g>
+  <g id="bullet-char-template-9679" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 813,0 C 632,0 489,54 383,161 276,268 223,411 223,592 223,773 276,916 383,1023 489,1130 632,1184 813,1184 992,1184 1136,1130 1245,1023 1353,916 1407,772 1407,592 1407,412 1353,268 1245,161 1136,54 992,0 813,0 Z"/>
+  </g>
+  <g id="bullet-char-template-8226" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 346,457 C 273,457 209,483 155,535 101,586 74,649 74,723 74,796 101,859 155,911 209,963 273,989 346,989 419,989 480,963 531,910 582,859 608,796 608,723 608,648 583,586 532,535 482,483 420,457 346,457 Z"/>
+  </g>
+  <g id="bullet-char-template-8211" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M -4,459 L 1135,459 1135,606 -4,606 -4,459 Z"/>
+  </g>
+  <g id="bullet-char-template-61548" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 173,740 C 173,903 231,1043 346,1159 462,1274 601,1332 765,1332 928,1332 1067,1274 1183,1159 1299,1043 1357,903 1357,740 1357,577 1299,437 1183,322 1067,206 928,148 765,148 601,148 462,206 346,322 231,437 173,577 173,740 Z"/>
+  </g>
+ </defs>
+ <defs class="TextEmbeddedBitmaps"/>
+ <g>
+  <g id="id2" class="Master_Slide">
+   <g id="bg-id2" class="Background"/>
+   <g id="bo-id2" class="BackgroundObjects"/>
+  </g>
+ </g>
+ <g class="SlideGroup">
+  <g>
+   <g id="container-id1">
+    <g id="id1" class="Slide" clip-path="url(#presentation_clip_path)">
+     <g class="Page">
+      <g class="Group">
+       <g class="com.sun.star.drawing.CustomShape">
+        <g id="id3">
+         <rect class="BoundingBox" stroke="none" fill="none" x="9482" y="8974" width="1037" height="1037"/>
+         <path fill="rgb(194,224,174)" stroke="none" d="M 10000,9992 L 9500,9992 9500,8992 10500,8992 10500,9992 10000,9992 Z"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 10000,9992 L 9500,9992 9500,8992 10500,8992 10500,9992 10000,9992 Z"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.OpenBezierShape">
+        <g id="id4">
+         <rect class="BoundingBox" stroke="none" fill="none" x="9582" y="9599" width="837" height="190"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 9600,9692 C 9700,9592 9900,9592 10000,9692 10108,9800 10300,9792 10400,9692"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.OpenBezierShape">
+        <g id="id5">
+         <rect class="BoundingBox" stroke="none" fill="none" x="9582" y="9121" width="837" height="190"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 9600,9214 C 9700,9114 9900,9114 10000,9214 10108,9322 10300,9314 10400,9214"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.LineShape">
+        <g id="id6">
+         <rect class="BoundingBox" stroke="none" fill="none" x="9882" y="9074" width="237" height="237"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 9900,9292 L 10100,9092"/>
+        </g>
+       </g>
+      </g>
+      <g class="Group">
+       <g class="com.sun.star.drawing.CustomShape">
+        <g id="id7">
+         <rect class="BoundingBox" stroke="none" fill="none" x="7482" y="6974" width="1038" height="1038"/>
+         <path fill="rgb(194,224,174)" stroke="none" d="M 8000,6992 C 8283,6992 8500,7209 8500,7492 8500,7775 8283,7992 8000,7992 7717,7992 7500,7775 7500,7492 7500,7209 7717,6992 8000,6992 Z M 7500,6992 L 7500,6992 Z M 8501,7993 L 8501,7993 Z"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 8000,6992 C 8283,6992 8500,7209 8500,7492 8500,7775 8283,7992 8000,7992 7717,7992 7500,7775 7500,7492 7500,7209 7717,6992 8000,6992 Z"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.OpenBezierShape">
+        <g id="id8">
+         <rect class="BoundingBox" stroke="none" fill="none" x="7582" y="7371" width="837" height="313"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 7600,7514 C 7800,7292 7900,7414 8000,7514 8108,7622 8200,7792 8400,7514"/>
+        </g>
+       </g>
+      </g>
+      <g class="Group">
+       <g class="com.sun.star.drawing.CustomShape">
+        <g id="id9">
+         <rect class="BoundingBox" stroke="none" fill="none" x="7482" y="8974" width="1038" height="1038"/>
+         <path fill="rgb(194,224,174)" stroke="none" d="M 8000,8992 C 8283,8992 8500,9209 8500,9492 8500,9775 8283,9992 8000,9992 7717,9992 7500,9775 7500,9492 7500,9209 7717,8992 8000,8992 Z M 7500,8992 L 7500,8992 Z M 8501,9993 L 8501,9993 Z"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 8000,8992 C 8283,8992 8500,9209 8500,9492 8500,9775 8283,9992 8000,9992 7717,9992 7500,9775 7500,9492 7500,9209 7717,8992 8000,8992 Z"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.LineShape">
+        <g id="id10">
+         <rect class="BoundingBox" stroke="none" fill="none" x="7682" y="9174" width="637" height="637"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 7700,9192 L 8300,9792"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.LineShape">
+        <g id="id11">
+         <rect class="BoundingBox" stroke="none" fill="none" x="7682" y="9174" width="637" height="637"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 7700,9792 L 8300,9192"/>
+        </g>
+       </g>
+      </g>
+      <g class="Group">
+       <g class="com.sun.star.drawing.CustomShape">
+        <g id="id12">
+         <rect class="BoundingBox" stroke="none" fill="none" x="11482" y="8974" width="1038" height="1038"/>
+         <path fill="rgb(194,224,174)" stroke="none" d="M 12000,8992 C 12283,8992 12500,9209 12500,9492 12500,9775 12283,9992 12000,9992 11717,9992 11500,9775 11500,9492 11500,9209 11717,8992 12000,8992 Z M 11500,8992 L 11500,8992 Z M 12501,9993 L 12501,9993 Z"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 12000,8992 C 12283,8992 12500,9209 12500,9492 12500,9775 12283,9992 12000,9992 11717,9992 11500,9775 11500,9492 11500,9209 11717,8992 12000,8992 Z"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.LineShape">
+        <g id="id13">
+         <rect class="BoundingBox" stroke="none" fill="none" x="11682" y="9174" width="637" height="637"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 11700,9192 L 12300,9792"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.LineShape">
+        <g id="id14">
+         <rect class="BoundingBox" stroke="none" fill="none" x="11682" y="9174" width="637" height="637"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 11700,9792 L 12300,9192"/>
+        </g>
+       </g>
+      </g>
+      <g class="Group">
+       <g class="com.sun.star.drawing.CustomShape">
+        <g id="id15">
+         <rect class="BoundingBox" stroke="none" fill="none" x="11482" y="6974" width="1038" height="1038"/>
+         <path fill="rgb(194,224,174)" stroke="none" d="M 12000,6992 C 12283,6992 12500,7209 12500,7492 12500,7775 12283,7992 12000,7992 11717,7992 11500,7775 11500,7492 11500,7209 11717,6992 12000,6992 Z M 11500,6992 L 11500,6992 Z M 12501,7993 L 12501,7993 Z"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 12000,6992 C 12283,6992 12500,7209 12500,7492 12500,7775 12283,7992 12000,7992 11717,7992 11500,7775 11500,7492 11500,7209 11717,6992 12000,6992 Z"/>
+        </g>
+       </g>
+       <g class="com.sun.star.drawing.OpenBezierShape">
+        <g id="id16">
+         <rect class="BoundingBox" stroke="none" fill="none" x="11582" y="7371" width="837" height="313"/>
+         <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 11600,7514 C 11800,7292 11900,7414 12000,7514 12108,7622 12200,7792 12400,7514"/>
+        </g>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id17">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8482" y="9316" width="1019" height="353"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 8500,9492 L 8995,9492"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 9500,9492 L 8972,9316 8972,9668 9500,9492 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id18">
+        <rect class="BoundingBox" stroke="none" fill="none" x="7824" y="7974" width="353" height="1019"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 8000,7992 L 8000,8487"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 8000,8992 L 8176,8464 7824,8464 8000,8992 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id19">
+        <rect class="BoundingBox" stroke="none" fill="none" x="11824" y="7974" width="353" height="1019"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 12000,7992 L 12000,8487"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 12000,8992 L 12176,8464 11824,8464 12000,8992 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id20">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10482" y="9316" width="1019" height="353"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 10500,9492 L 10995,9492"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 11500,9492 L 10972,9316 10972,9668 11500,9492 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id21">
+        <rect class="BoundingBox" stroke="none" fill="none" x="12482" y="9316" width="1019" height="353"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 12500,9492 L 12995,9492"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 13500,9492 L 12972,9316 12972,9668 13500,9492 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id22">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6482" y="9316" width="1019" height="353"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="35" stroke-linejoin="round" d="M 6500,9492 L 6995,9492"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 7500,9492 L 6972,9316 6972,9668 7500,9492 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id23">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3499" y="11991" width="4003" height="3"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 3500,11992 L 7500,11992"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id24">
+        <rect class="BoundingBox" stroke="none" fill="none" x="5499" y="10891" width="3" height="1103"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 5500,10892 L 5500,11992"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id25">
+        <rect class="BoundingBox" stroke="none" fill="none" x="5499" y="10991" width="1003" height="1003"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 5700,11100 L 5500,11992 6500,11992 6300,10992 5700,11100 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id26">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4499" y="10991" width="1003" height="1003"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 4700,10992 L 4500,11992 5500,11992 5300,11100 4700,10992 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id27">
+        <rect class="BoundingBox" stroke="none" fill="none" x="5499" y="14999" width="4003" height="3"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 5500,15000 L 9500,15000"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id28">
+        <rect class="BoundingBox" stroke="none" fill="none" x="7499" y="13899" width="3" height="1103"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 7500,13900 L 7500,15000"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id29">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8499" y="13999" width="1003" height="1003"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 8700,14100 L 8500,15000 9500,15000 9300,14000 8700,14100 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id30">
+        <rect class="BoundingBox" stroke="none" fill="none" x="7499" y="13999" width="1003" height="1003"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 7700,14000 L 7500,15000 8500,15000 8300,14100 7700,14000 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id31">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10499" y="14999" width="4003" height="3"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 10500,15000 L 14500,15000"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id32">
+        <rect class="BoundingBox" stroke="none" fill="none" x="12499" y="13899" width="3" height="1103"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12500,13900 L 12500,15000"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id33">
+        <rect class="BoundingBox" stroke="none" fill="none" x="12499" y="13999" width="1003" height="1003"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12700,14000 L 12500,15000 13500,15000 13300,14100 12700,14000 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id34">
+        <rect class="BoundingBox" stroke="none" fill="none" x="12499" y="11991" width="4003" height="3"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12500,11992 L 16500,11992"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id35">
+        <rect class="BoundingBox" stroke="none" fill="none" x="14499" y="10891" width="3" height="1103"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 14500,10892 L 14500,11992"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id36">
+        <rect class="BoundingBox" stroke="none" fill="none" x="13499" y="10991" width="1003" height="1003"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13700,10992 L 13500,11992 14500,11992 14300,11100 13700,10992 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id37">
+        <rect class="BoundingBox" stroke="none" fill="none" x="11499" y="13999" width="2003" height="1003"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11712,14000 L 11700,14000 11690,14052"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11679,14104 L 11669,14156"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11658,14208 L 11648,14260"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11638,14312 L 11627,14364"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11617,14416 L 11606,14469"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11596,14521 L 11585,14573"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11575,14625 L 11565,14677"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11554,14729 L 11544,14781"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11533,14833 L 11523,14885"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11513,14937 L 11502,14989"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11542,15000 L 11595,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11648,15000 L 11701,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11754,15000 L 11807,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11861,15000 L 11914,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11967,15000 L 12020,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12073,15000 L 12126,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12179,15000 L 12232,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12285,15000 L 12338,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12391,15000 L 12445,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12498,15000 L 12551,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12604,15000 L 12657,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12710,15000 L 12763,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12816,15000 L 12869,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12922,15000 L 12975,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13029,15000 L 13082,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13135,15000 L 13188,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13241,15000 L 13294,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13347,15000 L 13400,15000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13453,15000 L 13500,15000 13499,14994"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13488,14942 L 13478,14890"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13468,14838 L 13457,14785"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13447,14733 L 13436,14681"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13426,14629 L 13415,14577"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13405,14525 L 13395,14473"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13384,14421 L 13374,14369"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13363,14317 L 13353,14265"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13343,14213 L 13332,14161"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13322,14109 L 13311,14057"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13301,14005 L 13300,14000 13252,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13198,14000 L 13145,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13092,14000 L 13039,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12986,14000 L 12933,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12880,14000 L 12827,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12774,14000 L 12721,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12668,14000 L 12614,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12561,14000 L 12508,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12455,14000 L 12402,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12349,14000 L 12296,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12243,14000 L 12190,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12137,14000 L 12084,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12030,14000 L 11977,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11924,14000 L 11871,14000"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11818,14000 L 11765,14000"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id38">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4299" y="13243" width="2402" height="302"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 4300,13400 L 6270,13393"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6700,13392 L 6250,13244 6251,13543 6700,13392 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id39">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4562" y="12338" width="1739" height="963"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Liberation Sans, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="4812" y="13039"><tspan fill="rgb(0,0,0)" stroke="none">Fs/4</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id40">
+        <rect class="BoundingBox" stroke="none" fill="none" x="13300" y="13250" width="2402" height="301"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 15700,13400 L 13730,13400"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 13300,13400 L 13750,13550 13750,13250 13300,13400 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id41">
+        <rect class="BoundingBox" stroke="none" fill="none" x="13400" y="12427" width="2101" height="1674"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Liberation Sans, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="13650" y="13128"><tspan fill="rgb(0,0,0)" stroke="none">-Fs/4</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id42">
+        <rect class="BoundingBox" stroke="none" fill="none" x="7100" y="6000" width="1739" height="963"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Liberation Sans, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="7350" y="6701"><tspan fill="rgb(0,0,0)" stroke="none">Fs/4</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id43">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10900" y="6027" width="2101" height="1674"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Liberation Sans, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="11150" y="6728"><tspan fill="rgb(0,0,0)" stroke="none">-Fs/4</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id44">
+        <rect class="BoundingBox" stroke="none" fill="none" x="5999" y="9799" width="703" height="703"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6000,10500 L 6700,9800"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id45">
+        <rect class="BoundingBox" stroke="none" fill="none" x="7999" y="9799" width="903" height="3703"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 8000,13500 L 8900,9800"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id46">
+        <rect class="BoundingBox" stroke="none" fill="none" x="11299" y="9799" width="703" height="3703"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12000,13500 L 11300,9800"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id47">
+        <rect class="BoundingBox" stroke="none" fill="none" x="12999" y="9799" width="903" height="703"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13900,10500 L 13000,9800"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id48">
+        <rect class="BoundingBox" stroke="none" fill="none" x="9200" y="6900" width="1659" height="1917"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Liberation Sans, sans-serif" font-size="494px" font-weight="400"><tspan class="TextPosition" x="9518" y="7474"><tspan fill="rgb(0,0,0)" stroke="none">Half </tspan></tspan></tspan><tspan class="TextParagraph" font-family="Liberation Sans, sans-serif" font-size="494px" font-weight="400"><tspan class="TextPosition" x="9450" y="8029"><tspan fill="rgb(0,0,0)" stroke="none">Band</tspan></tspan></tspan><tspan class="TextParagraph" font-family="Liberation Sans, sans-serif" font-size="494px" font-weight="400"><tspan class="TextPosition" x="9478" y="8584"><tspan fill="rgb(0,0,0)" stroke="none">Filter</tspan></tspan></tspan></text>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
