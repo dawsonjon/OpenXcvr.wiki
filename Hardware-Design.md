@@ -1,5 +1,7 @@
 # Hardware Design
 
+![HW Block Diagram](images/HW_Block_Diagram.svg)
+
 ## FPGA
 
 ![Max 1000](images/max1000.jpg)
