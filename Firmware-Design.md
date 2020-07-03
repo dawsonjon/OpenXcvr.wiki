@@ -32,6 +32,15 @@ The filter uses a Finite Impulse Response (FIR) design. The filter uses two memo
 
 To provide an even greater range of filter bandwidths, the filter allows 4 possible frequency responses to be selected. This is achieved by increasing the size of the filter kernel RAM so that 4 filter kernels can be accommodated. The 2 MSBs of the kernel RAM address select between the available filter kernels.
 
+| MODE | Fs (kHz)    | Filter Bandwidth (normalised) | Filter Bandwidth (kHz)
+|----  | ----   |   ----       | -----
+| AM   | 24.4   |   Fs/4       | ~+/-3 
+| NFM  | 39.0   |   Fs/4       | ~+/-5 
+| FM   | 65.2   |   Fs/4       | ~+/-8 
+| USB  | 24.4   |   Fs/8       | ~+/-1.5 
+| LSB  | 24.4   |   Fs/8       | ~+/-1.5 
+| CW   | 24.4   |   Fs/80      | ~+/-0.15 (300Hz) 
+
 ### Demodulator
 
 The demodulator converts the I and Q outputs of the filter into a single real audio output to supply the speaker.
