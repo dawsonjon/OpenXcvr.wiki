@@ -108,7 +108,7 @@ The flexibility of the FPGA allows some other properties of the switching amplif
 
 ![Low Pass Filters](images/low-pass.png)
 
-Due to the dithering employed, the TX output should be relatively free from harmonics. The power in the harmonics is effectively converted into wideband noise. Most of this noise lies outside the HF band and is filtered away. However, the Power Amplifier may add additional harmonics and good practice dictates that a low pass filter should be employed after the Power Amplifier to prevent unwanted spurious emissions.
+The Power Amplifier is a non-linear design, which creates harmonics, good practice dictates that a low pass filter should be employed after the Power Amplifier to prevent unintended emissions.
 
 The low pass filter must handle 5 (ish) watts of RF power, so the inductors used in the low pass filter are hand-wound toroidal inductors. OpenXCVR uses a relay switched design similar in principle to [mcHF](http://www.m0nka.co.uk/) and [ubitx](https://ubitx.net/). This [article](https://web.archive.org/web/20121023003631/http://www.gqrp.com/technical2.htm) provides the basic filter designs.
 
