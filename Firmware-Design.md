@@ -74,7 +74,7 @@ Having calculated the gain, we simply multiply the signal by the gain to give an
 
 ## Transmitter
 
-![Transmitter](images/receiver_signal_path.svg)
+![Transmitter](images/transmitter_signal_path.svg)
 
 ### Modulator
 
